@@ -1,0 +1,10 @@
+
+# Python cache
+__pycache__/
+
+# Virtual environments
+venv/
+
+# other files
+reader_progression.json
+*.pdf
