@@ -1,7 +1,7 @@
 import pymupdf
 
 
-def extract_assembled_paragraphs(pdf_path, password=None, start_page=13, top_margin=50, bottom_margin=0):
+def extract_assembled_paragraphs(pdf_path, password=None, start_page=1, top_margin=50, bottom_margin=0):
     doc = pymupdf.open(pdf_path)
 
     if doc.needs_pass and password:

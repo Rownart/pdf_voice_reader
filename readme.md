@@ -75,7 +75,7 @@ Run the application from the controller:
 python controller.py
 ```
 
-1. Set the **Page départ** (defaults to `13` to skip covers and tables of contents).
+1. Set the **Page départ** (defaults to `1`, used to skip covers and tables of contents).
 2. Click **Ouvrir un PDF** and select your book.
 3. Select your preferred **Voix** and **Vitesse**.
 4. Click **Lire** to begin listening. Your progress is automatically saved after every paragraph.
